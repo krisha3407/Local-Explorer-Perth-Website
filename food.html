@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hidden Food &amp; Coffee Gems - Local Explorer Perth</title>
+  <meta name="description" content="The Perth food guide locals share with their friends. Coffee dens, laneway bars, dessert spots and brunch icons." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-testid="food-page">
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" data-testid="brand-link">
+        <i class="fa-solid fa-star"></i>
+        <span>Local Explorer Perth</span>
+      </a>
+      <nav>
+        <ul class="nav-menu" data-testid="desktop-nav">
+          <li><a href="index.html" data-testid="nav-home">Home</a></li>
+          <li><a href="areas.html" data-testid="nav-areas">Areas</a></li>
+          <li><a href="food.html" class="active" data-testid="nav-food">Food &amp; Coffee</a></li>
+          <li><a href="nature.html" data-testid="nav-nature">Nature</a></li>
+          <li><a href="planner.html" data-testid="nav-planner">Plan Your Day</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" data-testid="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div class="mobile-menu" data-testid="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="areas.html">Areas</a>
+      <a href="food.html" class="active">Food &amp; Coffee</a>
+      <a href="nature.html">Nature</a>
+      <a href="planner.html">Plan Your Day</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1 data-testid="food-title">Hidden Food &amp; Coffee Gems</h1>
+      <p>Fifteen local-loved spots : from laneway toasties to natural-wine bars and rooftop cocktails. Filter, search, devour.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="controls-bar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search by name, suburb or vibe..." data-testid="food-search-input" aria-label="Search food spots" />
+        </div>
+        <div class="filter-row" data-testid="food-filters" role="group" aria-label="Filter by category">
+          <button class="filter-btn active" data-filter="all"         data-testid="filter-btn-all">All</button>
+          <button class="filter-btn"        data-filter="coffee"      data-testid="filter-btn-coffee">Coffee</button>
+          <button class="filter-btn"        data-filter="restaurants" data-testid="filter-btn-restaurants">Restaurants</button>
+          <button class="filter-btn"        data-filter="bars"        data-testid="filter-btn-bars">Bars</button>
+          <button class="filter-btn"        data-filter="desserts"    data-testid="filter-btn-desserts">Desserts</button>
+          <button class="filter-btn"        data-filter="brunch"      data-testid="filter-btn-brunch">Brunch</button>
+        </div>
+      </div>
+
+      <div class="food-grid" data-testid="food-grid">
+
+        <!-- 1 -->
+        <article class="food-card" data-category="bars" data-testid="food-card-1">
+          <div class="img" style="background-image:url('assets/img/small-bar.jpg')">
+            <span class="cat-pill">Bars</span>
+          </div>
+          <div class="body">
+            <h4>Small Bar</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Northbridge</p>
+            <p class="desc">A hidden rooftop cocktail bar tucked above William Street : locals' first call for a date night.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.5</span>
+              <span class="tag">rooftop</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="food-card" data-category="bars" data-testid="food-card-2">
+          <div class="img" style="background-image:url('assets/img/petition-beer.jpg')">
+            <span class="cat-pill">Bars</span>
+          </div>
+          <div class="body">
+            <h4>Petition Beer Corner</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> CBD</p>
+            <p class="desc">Craft beer in a converted heritage building beside the State Buildings : 18 ever-changing taps.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.2</span>
+              <span class="tag">craft beer</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="food-card" data-category="desserts" data-testid="food-card-3">
+          <div class="img" style="background-image:url('assets/img/joy-cupcakes.jpg')">
+            <span class="cat-pill">Desserts</span>
+          </div>
+          <div class="body">
+            <h4>Joy Cupcakes</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Mount Lawley</p>
+            <p class="desc">Instagram-worthy dessert spot famous for towering frosted cupcakes and rainbow layer cakes.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.7</span>
+              <span class="tag">sweet</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="food-card" data-category="coffee" data-testid="food-card-4">
+          <div class="img" style="background-image:url('assets/img/blackbird-espresso.jpg')">
+            <span class="cat-pill">Coffee</span>
+          </div>
+          <div class="body">
+            <h4>Blackbird Espresso</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Leederville</p>
+            <p class="desc">Local roaster pulling silky single-origin shots in a sun-drenched corner spot.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.3</span>
+              <span class="tag">espresso</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="food-card" data-category="restaurants" data-testid="food-card-5">
+          <div class="img" style="background-image:url('assets/img/bivouac-canteen.jpg')">
+            <span class="cat-pill">Restaurants</span>
+          </div>
+          <div class="body">
+            <h4>Bivouac Canteen &amp; Bar</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Northbridge</p>
+            <p class="desc">Middle-Eastern share plates under warm-pine neon : order the harissa lamb shoulder.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.4</span>
+              <span class="tag">share plates</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="food-card" data-category="brunch" data-testid="food-card-6">
+          <div class="img" style="background-image:url('assets/img/toastface-grillah.jpg')">
+            <span class="cat-pill">Brunch</span>
+          </div>
+          <div class="body">
+            <h4>Toastface Grillah</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Grand Lane, CBD</p>
+            <p class="desc">A tiny laneway hatch slinging Perth's most over-the-top gourmet toasties since 2014.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.5</span>
+              <span class="tag">laneway</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="food-card" data-category="brunch" data-testid="food-card-7">
+          <div class="img" style="background-image:url('assets/img/sayers-sister.jpg')">
+            <span class="cat-pill">Brunch</span>
+          </div>
+          <div class="body">
+            <h4>Sayers Sister</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Highgate</p>
+            <p class="desc">All-day brunch icon : the eggs benedict with leg ham is a Perth rite of passage.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.4</span>
+              <span class="tag">brunch</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="food-card" data-category="restaurants" data-testid="food-card-8">
+          <div class="img" style="background-image:url('assets/img/lalla-rookh.jpg')">
+            <span class="cat-pill">Restaurants</span>
+          </div>
+          <div class="body">
+            <h4>Lalla Rookh</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> CBD</p>
+            <p class="desc">Basement Italian eating house and wine cellar : handmade pasta, low-fi soundtrack.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.3</span>
+              <span class="tag">Italian</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="food-card" data-category="restaurants" data-testid="food-card-9">
+          <div class="img" style="background-image:url('assets/img/long-chim.jpg')">
+            <span class="cat-pill">Restaurants</span>
+          </div>
+          <div class="body">
+            <h4>Long Chim</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> State Buildings, CBD</p>
+            <p class="desc">David Thompson's wildly authentic Thai street food beneath the State Buildings.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.5</span>
+              <span class="tag">Thai</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="food-card" data-category="bars" data-testid="food-card-10">
+          <div class="img" style="background-image:url('assets/img/hadiqa-rooftop.jpg')">
+            <span class="cat-pill">Bars</span>
+          </div>
+          <div class="body">
+            <h4>Hadiqa Rooftop</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Hibernian Place, CBD</p>
+            <p class="desc">Scott Pickett's Lebanese rooftop garden : fig-leaf mojitos and skyline views.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.4</span>
+              <span class="tag">rooftop</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11 -->
+        <article class="food-card" data-category="bars" data-testid="food-card-11">
+          <div class="img" style="background-image:url('assets/img/wines-of-while.jpg')">
+            <span class="cat-pill">Bars</span>
+          </div>
+          <div class="body">
+            <h4>Wines of While</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Northbridge</p>
+            <p class="desc">A tiny natural-wine bar where the menu changes nightly : locals' favourite.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.6</span>
+              <span class="tag">natural wine</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 12 -->
+        <article class="food-card" data-category="brunch" data-testid="food-card-12">
+          <div class="img" style="background-image:url('assets/img/gordon-st-garage.jpg')">
+            <span class="cat-pill">Brunch</span>
+          </div>
+          <div class="body">
+            <h4>Gordon St Garage</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> West Perth</p>
+            <p class="desc">All-day brunch in a converted warehouse roastery : corn fritters with chorizo essential.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.3</span>
+              <span class="tag">warehouse</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13 -->
+        <article class="food-card" data-category="bars" data-testid="food-card-13">
+          <div class="img" style="background-image:url('assets/img/the-standard.jpg')">
+            <span class="cat-pill">Bars</span>
+          </div>
+          <div class="body">
+            <h4>The Standard</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Northbridge</p>
+            <p class="desc">Leafy beer garden hidden behind a heritage facade : perfect for slow Sundays.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.4</span>
+              <span class="tag">garden bar</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 14 -->
+        <article class="food-card" data-category="restaurants" data-testid="food-card-14">
+          <div class="img" style="background-image:url('assets/img/si-paradiso.jpg')">
+            <span class="cat-pill">Restaurants</span>
+          </div>
+          <div class="body">
+            <h4>Si Paradiso</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Highgate</p>
+            <p class="desc">Wood-fired Italian with a Riviera-by-the-pool feel : cocktails in the pink-tiled courtyard.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.5</span>
+              <span class="tag">Italian</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 15 -->
+        <article class="food-card" data-category="desserts" data-testid="food-card-15">
+          <div class="img" style="background-image:url('assets/img/chu-bakery.jpg')">
+            <span class="cat-pill">Desserts</span>
+          </div>
+          <div class="body">
+            <h4>Chu Bakery</h4>
+            <p class="loc"><i class="fa-solid fa-location-dot"></i> Highgate</p>
+            <p class="desc">Famed for laminated croissants and the kind of doughnut queue people happily join.</p>
+            <div class="meta">
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.6</span>
+              <span class="tag">pastry</span>
+            </div>
+          </div>
+        </article>
+
+        <p class="no-results" data-testid="food-no-results" style="display:none">
+          <i class="fa-regular fa-face-frown" style="font-size:1.4rem;margin-right:8px;color:var(--sunset)"></i>
+          No spots match that search. Try a different filter or keyword.
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand"><i class="fa-solid fa-star"></i> Local Explorer Perth</div>
+          <p>An independent guide to the corners of Perth only locals usually know about.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="areas.html">Areas</a></li>
+            <li><a href="food.html">Food &amp; Coffee</a></li>
+            <li><a href="nature.html">Nature &amp; Walks</a></li>
+            <li><a href="planner.html">Plan Your Day</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Areas</h5>
+          <ul>
+            <li><a href="areas.html">North Perth</a></li>
+            <li><a href="areas.html">South Perth</a></li>
+            <li><a href="areas.html">Fremantle</a></li>
+            <li><a href="areas.html">Cottesloe</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <p><i class="fa-solid fa-envelope" style="margin-right:6px;color:var(--sunset)"></i> hello@localexplorerperth.au</p>
+          <p><i class="fa-solid fa-location-dot" style="margin-right:6px;color:var(--sunset)"></i> Perth, Western Australia</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; <span id="year"></span> Local Explorer Perth. Crafted on Whadjuk Noongar Country.</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>

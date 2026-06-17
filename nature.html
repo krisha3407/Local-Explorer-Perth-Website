@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nature &amp; Walks - Local Explorer Perth</title>
+  <meta name="description" content="Perth's best coastal walks, hidden bushland trails and waterfalls : from Kings Park to the Perth Hills." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-testid="nature-page">
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" data-testid="brand-link">
+        <i class="fa-solid fa-star"></i>
+        <span>Local Explorer Perth</span>
+      </a>
+      <nav>
+        <ul class="nav-menu" data-testid="desktop-nav">
+          <li><a href="index.html" data-testid="nav-home">Home</a></li>
+          <li><a href="areas.html" data-testid="nav-areas">Areas</a></li>
+          <li><a href="food.html" data-testid="nav-food">Food &amp; Coffee</a></li>
+          <li><a href="nature.html" class="active" data-testid="nav-nature">Nature</a></li>
+          <li><a href="planner.html" data-testid="nav-planner">Plan Your Day</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" data-testid="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div class="mobile-menu" data-testid="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="areas.html">Areas</a>
+      <a href="food.html">Food &amp; Coffee</a>
+      <a href="nature.html" class="active">Nature</a>
+      <a href="planner.html">Plan Your Day</a>
+    </div>
+  </header>
+
+  <section class="page-hero" style="background:linear-gradient(135deg,var(--eucalyptus) 0%,var(--ocean) 100%)">
+    <div class="container">
+      <h1 data-testid="nature-title">Nature &amp; Walks</h1>
+      <p>From bushland a tram-ride from the city to waterfalls in the hills : eight outdoor escapes that prove Perth wears its wild side proudly.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="nature-grid" data-testid="nature-grid">
+
+        <article class="nature-card fade-up" data-testid="nature-card-1">
+          <div class="img" style="background-image:url('assets/img/kings-park-walkway.jpg')"></div>
+          <div class="nature-body">
+            <span class="difficulty easy">Easy</span>
+            <h3 style="margin-top:8px">Kings Park Lotterywest Federation Walkway</h3>
+            <div class="meta-row">
+              <span><i class="fa-solid fa-route"></i> 0.6 km loop</span>
+              <span><i class="fa-solid fa-clock"></i> 20 min</span>
+              <span><i class="fa-solid fa-location-dot"></i> West Perth</span>
+            </div>
+            <p class="desc">An elevated glass-and-steel canopy walkway threading through the eucalypts with city-and-river views around every corner. Best at golden hour.</p>
+          </div>
+        </article>
+
+        <article class="nature-card fade-up" data-testid="nature-card-2">
+          <div class="img" style="background-image:url('assets/img/bold-park.jpg')"></div>
+          <div class="nature-body">
+            <span class="difficulty easy">Easy</span>
+            <h3 style="margin-top:8px">Bold Park &amp; Reabold Hill</h3>
+            <div class="meta-row">
+              <span><i class="fa-solid fa-route"></i> 4.5 km</span>
+              <span><i class="fa-solid fa-clock"></i> 75 min</span>
+              <span><i class="fa-solid fa-location-dot"></i> City Beach</span>
+            </div>
+            <p class="desc">Coastal heath and tuart woodland with a summit lookout : the only place where you can see Rottnest, the city skyline and the Darling Range in one sweep.</p>
+          </div>
+        </article>
+
+        <article class="nature-card fade-up" data-testid="nature-card-3">
+          <div class="img" style="background-image:url('assets/img/lesmurdie-falls.jpg')"></div>
+          <div class="nature-body">
+            <span class="difficulty moderate">Moderate</span>
+            <h3 style="margin-top:8px">Lesmurdie Falls Loop</h3>
+            <div class="meta-row">
+              <span><i class="fa-solid fa-route"></i> 3.2 km</span>
+              <span><i class="fa-solid fa-clock"></i> 90 min</span>
+              <span><i class="fa-solid fa-location-dot"></i> Mundy Regional Park</span>
+            </div>
+            <p class="desc">A 40-metre waterfall plunging into the Lesmurdie Brook gorge : at its thundering best from June to October.</p>
+          </div>
+        </article>
+
+        <article class="nature-card fade-up" data-testid="nature-card-4">
+          <div class="img" style="background-image:url('assets/img/cottesloe-walk.jpg')"></div>
+          <div class="nature-body">
+            <span class="difficulty easy">Easy</span>
+            <h3 style="margin-top:8px">Cottesloe to Swanbourne Coastal Walk</h3>
+            <div class="meta-row">
+              <span><i class="fa-solid fa-route"></i> 5 km return</span>
+              <span><i class="fa-solid fa-clock"></i> 60 min</span>
+              <span><i class="fa-solid fa-location-dot"></i> Cottesloe</span>
+            </div>
+            <p class="desc">A clifftop boardwalk between two beach icons : sculptures, swimmers and that turquoise Indian Ocean stretching to the horizon.</p>
+          </div>
+        </article>
+
+        <article class="nature-card fade-up" data-testid="nature-card-5">
+          <div class="img" style="background-image:url('assets/img/john-forrest-np.jpg')"></div>
+          <div class="nature-body">
+            <span class="difficulty moderate">Moderate</span>
+            <h3 style="margin-top:8px">John Forrest National Park</h3>
+            <div class="meta-row">
+              <span><i class="fa-solid fa-route"></i> 7 km</span>
+              <span><i class="fa-solid fa-clock"></i> 2.5 hrs</span>
+              <span><i class="fa-solid fa-location-dot"></i> Hovea</span>
+            </div>
+            <p class="desc">WA's first national park : Eagle View Walk Trail rewards you with kangaroos, wildflowers and the cascading Hovea Falls.</p>
+          </div>
+        </article>
+
+        <article class="nature-card fade-up" data-testid="nature-card-6">
+          <div class="img" style="background-image:url('assets/img/yanchep-koala.jpg')"></div>
+          <div class="nature-body">
+            <span class="difficulty easy">Easy</span>
+            <h3 style="margin-top:8px">Yanchep Koala Boardwalk</h3>
+            <div class="meta-row">
+              <span><i class="fa-solid fa-route"></i> 240 m loop</span>
+              <span><i class="fa-solid fa-clock"></i> 30 min</span>
+              <span><i class="fa-solid fa-location-dot"></i> Yanchep National Park</span>
+            </div>
+            <p class="desc">Yes : koalas in WA. The 240m raised boardwalk drifts through a stand of eucalypts where the locals snooze most of the day.</p>
+          </div>
+        </article>
+
+        <article class="nature-card fade-up" data-testid="nature-card-7">
+          <div class="img" style="background-image:url('assets/img/jacobs-ladder.jpg')"></div>
+          <div class="nature-body">
+            <span class="difficulty hard">Hard</span>
+            <h3 style="margin-top:8px">Jacob's Ladder Stair Climb</h3>
+            <div class="meta-row">
+              <span><i class="fa-solid fa-route"></i> 242 steps</span>
+              <span><i class="fa-solid fa-clock"></i> 15 min</span>
+              <span><i class="fa-solid fa-location-dot"></i> West Perth</span>
+            </div>
+            <p class="desc">Perth's favourite outdoor staircase : a punishingly steep climb up to Kings Park with the city skyline opening up behind you.</p>
+          </div>
+        </article>
+
+        <article class="nature-card fade-up" data-testid="nature-card-8">
+          <div class="img" style="background-image:url('assets/img/rottnest-island.jpg')"></div>
+          <div class="nature-body">
+            <span class="difficulty moderate">Moderate</span>
+            <h3 style="margin-top:8px">Rottnest Island Wadjemup Loop</h3>
+            <div class="meta-row">
+              <span><i class="fa-solid fa-route"></i> 10 km</span>
+              <span><i class="fa-solid fa-clock"></i> 3 hrs (by bike)</span>
+              <span><i class="fa-solid fa-location-dot"></i> Rottnest Island</span>
+            </div>
+            <p class="desc">Cycle past 63 beaches, salt lakes and quokkas in every direction. Hop off at Pinky's, Little Salmon Bay and the Wadjemup Lighthouse.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand"><i class="fa-solid fa-star"></i> Local Explorer Perth</div>
+          <p>An independent guide to the corners of Perth only locals usually know about.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="areas.html">Areas</a></li>
+            <li><a href="food.html">Food &amp; Coffee</a></li>
+            <li><a href="nature.html">Nature &amp; Walks</a></li>
+            <li><a href="planner.html">Plan Your Day</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Areas</h5>
+          <ul>
+            <li><a href="areas.html">North Perth</a></li>
+            <li><a href="areas.html">South Perth</a></li>
+            <li><a href="areas.html">Fremantle</a></li>
+            <li><a href="areas.html">Cottesloe</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <p><i class="fa-solid fa-envelope" style="margin-right:6px;color:var(--sunset)"></i> hello@localexplorerperth.au</p>
+          <p><i class="fa-solid fa-location-dot" style="margin-right:6px;color:var(--sunset)"></i> Perth, Western Australia</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; <span id="year"></span> Local Explorer Perth. Crafted on Whadjuk Noongar Country.</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>

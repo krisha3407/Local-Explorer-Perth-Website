@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Explorer Perth - Hidden Gems City Guide</title>
+  <meta name="description" content="Discover Perth's hidden gems - secret cafes, scenic viewpoints, coastal walks and the spots only locals know." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-testid="home-page">
+
+  <!--HEADER-->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" data-testid="brand-link">
+        <i class="fa-solid fa-star"></i>
+        <span>Local Explorer Perth</span>
+      </a>
+      <nav>
+        <ul class="nav-menu" data-testid="desktop-nav">
+          <li><a href="index.html" class="active" data-testid="nav-home">Home</a></li>
+          <li><a href="areas.html" data-testid="nav-areas">Areas</a></li>
+          <li><a href="food.html" data-testid="nav-food">Food &amp; Coffee</a></li>
+          <li><a href="nature.html" data-testid="nav-nature">Nature</a></li>
+          <li><a href="planner.html" data-testid="nav-planner">Plan Your Day</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" data-testid="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div class="mobile-menu" data-testid="mobile-menu">
+      <a href="index.html" class="active">Home</a>
+      <a href="areas.html">Areas</a>
+      <a href="food.html">Food &amp; Coffee</a>
+      <a href="nature.html">Nature</a>
+      <a href="planner.html">Plan Your Day</a>
+    </div>
+  </header>
+
+  <!--HERO-->
+  <section class="hero" data-testid="hero">
+    <div class="container hero-inner">
+      <h1 data-testid="hero-title">Discover Perth's Hidden Gems</h1>
+      <p class="lead" data-testid="hero-subtitle">
+        Uncover the secret spots that locals love. From hidden cafes to stunning viewpoints,
+        explore Perth like never before.
+      </p>
+      <div class="hero-cta">
+        <a href="areas.html" class="btn btn-primary" data-testid="start-exploring-btn">
+          <i class="fa-solid fa-compass"></i> Start Exploring
+        </a>
+        <button type="button" class="btn btn-ghost" data-testid="surprise-btn">
+          <i class="fa-solid fa-dice"></i> Surprise Me!
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!--FEATURED PLACE-->
+  <section class="section">
+    <div class="container">
+      <p style="color:var(--sunset);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem;margin-bottom:8px">Featured this week</p>
+      <h2 class="section-title">A local favourite right now</h2>
+      <p class="section-subtitle">Heritage charm meets sweeping valley views : pour-overs by day, cocktails by night.</p>
+
+      <div class="featured-card fade-up" data-testid="featured-place-card">
+        <div class="img" style="background-image:url('assets/img/guildford-rooftop.jpg')">
+          <span class="featured-badge">Hidden Gem</span>
+        </div>
+        <div class="featured-body">
+          <h3 data-testid="featured-name">The Guildford Hotel Rooftop</h3>
+          <div class="rating" data-testid="featured-rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star-half-stroke"></i>
+            <span class="num">4.3 / 5</span>
+          </div>
+          <div class="tag-row">
+            <span class="tag">historic</span>
+            <span class="tag">rooftop</span>
+            <span class="tag">views</span>
+            <span class="tag">Swan Valley</span>
+          </div>
+          <p style="color:var(--ink-soft);margin-bottom:20px">
+            Burned, restored and reborn : Guildford's grand 1886 hotel hides one of Perth's best
+            rooftop terraces. Sunday sessions here are pure local magic, especially with the sun
+            dropping behind the Darling Range.
+          </p>
+          <a href="areas.html" class="btn btn-outline" data-testid="featured-explore-btn">
+            Explore the area <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--PREVIEW CARDS-->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="section-title">Where will you wander next?</h2>
+      <p class="section-subtitle">Four ways to dive deeper into Perth.</p>
+
+      <div class="preview-grid">
+        <a href="areas.html" class="preview-card fade-up" data-testid="preview-areas">
+          <div class="img" style="background-image:url('assets/img/perth-hero.jpg')"></div>
+          <div class="body">
+            <h4><i class="fa-solid fa-map-location-dot" style="color:var(--ocean);margin-right:6px"></i> Areas</h4>
+            <p>Six neighbourhoods, hand-picked spots and the stories behind them.</p>
+            <span class="arrow">Explore areas <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="food.html" class="preview-card fade-up" data-testid="preview-food">
+          <div class="img" style="background-image:url('assets/img/blackbird-espresso.jpg')"></div>
+          <div class="body">
+            <h4><i class="fa-solid fa-mug-saucer" style="color:var(--sunset);margin-right:6px"></i> Food &amp; Coffee</h4>
+            <p>Tucked-away laneway bars, rooftop cocktails and Perth's best espresso.</p>
+            <span class="arrow">See the list <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="nature.html" class="preview-card fade-up" data-testid="preview-nature">
+          <div class="img" style="background-image:url('assets/img/bold-park.jpg')"></div>
+          <div class="body">
+            <h4><i class="fa-solid fa-tree" style="color:var(--eucalyptus);margin-right:6px"></i> Nature &amp; Walks</h4>
+            <p>Coastal cliffs, hidden waterfalls and Kings Park at golden hour.</p>
+            <span class="arrow">Get outdoors <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="planner.html" class="preview-card fade-up" data-testid="preview-planner">
+          <div class="img" style="background-image:url('assets/img/cottesloe-beach.jpg')"></div>
+          <div class="body">
+            <h4><i class="fa-solid fa-calendar-days" style="color:var(--ocean);margin-right:6px"></i> Plan Your Day</h4>
+            <p>Tell us where you're headed : we'll build a local-style itinerary.</p>
+            <span class="arrow">Open planner <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!--STATS-->
+  <section class="stats section">
+    <div class="container">
+      <div class="stats-grid" data-testid="stats-grid">
+        <div class="stat-item fade-up">
+          <span class="num">50+</span>
+          <p class="lbl">Hidden Gems</p>
+        </div>
+        <div class="stat-item fade-up">
+          <span class="num">10+</span>
+          <p class="lbl">Areas Covered</p>
+        </div>
+        <div class="stat-item fade-up">
+          <span class="num">100%</span>
+          <p class="lbl">Local Verified</p>
+        </div>
+        <div class="stat-item fade-up">
+          <span class="num">365</span>
+          <p class="lbl">Days a Year</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--SURPRISE MODAL-->
+  <div class="modal-overlay" data-testid="surprise-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal">
+      <div class="img" data-testid="surprise-img"></div>
+      <div class="modal-body">
+        <span class="area-tag" data-testid="surprise-area"></span>
+        <h3 data-testid="surprise-name"></h3>
+        <p data-testid="surprise-desc"></p>
+        <div class="modal-actions">
+          <button class="btn btn-primary" data-testid="surprise-again-btn"><i class="fa-solid fa-shuffle"></i> Try another</button>
+          <button class="btn btn-outline" data-testid="surprise-close-btn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--FOOTER-->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand"><i class="fa-solid fa-star"></i> Local Explorer Perth</div>
+          <p>An independent guide to the corners of Perth only locals usually know about. Made with sun, salt and a flat white.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="areas.html">Areas</a></li>
+            <li><a href="food.html">Food &amp; Coffee</a></li>
+            <li><a href="nature.html">Nature &amp; Walks</a></li>
+            <li><a href="planner.html">Plan Your Day</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Areas</h5>
+          <ul>
+            <li><a href="areas.html">North Perth</a></li>
+            <li><a href="areas.html">South Perth</a></li>
+            <li><a href="areas.html">Fremantle</a></li>
+            <li><a href="areas.html">Cottesloe</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <p><i class="fa-solid fa-envelope" style="margin-right:6px;color:var(--sunset)"></i> hello@localexplorerperth.au</p>
+          <p><i class="fa-solid fa-location-dot" style="margin-right:6px;color:var(--sunset)"></i> Perth, Western Australia</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="year"></span> Local Explorer Perth. Crafted on Whadjuk Noongar Country.
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>

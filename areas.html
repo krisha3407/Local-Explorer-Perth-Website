@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Perth by Area - Local Explorer Perth</title>
+  <meta name="description" content="Discover Perth neighbourhood by neighbourhood - North Perth, South Perth, East Perth, West Perth, Fremantle, Cottesloe and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-testid="areas-page">
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" data-testid="brand-link">
+        <i class="fa-solid fa-star"></i>
+        <span>Local Explorer Perth</span>
+      </a>
+      <nav>
+        <ul class="nav-menu" data-testid="desktop-nav">
+          <li><a href="index.html" data-testid="nav-home">Home</a></li>
+          <li><a href="areas.html" class="active" data-testid="nav-areas">Areas</a></li>
+          <li><a href="food.html" data-testid="nav-food">Food &amp; Coffee</a></li>
+          <li><a href="nature.html" data-testid="nav-nature">Nature</a></li>
+          <li><a href="planner.html" data-testid="nav-planner">Plan Your Day</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" data-testid="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div class="mobile-menu" data-testid="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="areas.html" class="active">Areas</a>
+      <a href="food.html">Food &amp; Coffee</a>
+      <a href="nature.html">Nature</a>
+      <a href="planner.html">Plan Your Day</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1 data-testid="areas-title">Explore Perth by Area</h1>
+      <p>Each pocket of Perth has its own rhythm. Use this guide to find the neighbourhood that matches your mood : then dive into the streets the locals actually walk.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="areas-grid" data-testid="areas-grid">
+
+        <!-- North Perth -->
+        <article class="area-card fade-up" data-testid="area-card-north">
+          <div class="img" style="background-image:url('assets/img/north-perth.jpg')">
+            <span class="ribbon">Trendy &amp; leafy</span>
+          </div>
+          <div class="area-body">
+            <h3><i class="fa-solid fa-sun"></i> North Perth</h3>
+            <p class="desc">Trendy cafes, art galleries and leafy streets stretching from Mount Lawley to Highgate.</p>
+            <h4>Local picks</h4>
+            <ul class="spots-list">
+              <li><i class="fa-solid fa-mug-hot"></i><div><strong>Mary Street Bakery</strong><span>House-fried doughnuts and a brunch line worth joining.</span></div></li>
+              <li><i class="fa-solid fa-leaf"></i><div><strong>Hyde Park</strong><span>Two lakes ringed by century-old Moreton Bay figs.</span></div></li>
+              <li><i class="fa-solid fa-palette"></i><div><strong>Northbridge Cultural Centre</strong><span>PICA, the State Library and live music after dark.</span></div></li>
+              <li><i class="fa-solid fa-store"></i><div><strong>Angove Street Strip</strong><span>Independent boutiques, vintage finds and corner pubs.</span></div></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- South Perth -->
+        <article class="area-card fade-up" data-testid="area-card-south">
+          <div class="img" style="background-image:url('assets/img/south-perth.jpg')">
+            <span class="ribbon">River views</span>
+          </div>
+          <div class="area-body">
+            <h3><i class="fa-solid fa-umbrella-beach"></i> South Perth</h3>
+            <p class="desc">River views, quiet parks and family-friendly attractions across the water from the city.</p>
+            <h4>Local picks</h4>
+            <ul class="spots-list">
+              <li><i class="fa-solid fa-water"></i><div><strong>South Perth Foreshore</strong><span>The classic skyline-and-swans postcard view of Perth.</span></div></li>
+              <li><i class="fa-solid fa-anchor"></i><div><strong>Point Walter Reserve</strong><span>A 1km sandbar that emerges at low tide.</span></div></li>
+              <li><i class="fa-solid fa-ship"></i><div><strong>Mends Street Jetty</strong><span>The prettiest ferry ride to Elizabeth Quay.</span></div></li>
+              <li><i class="fa-solid fa-paw"></i><div><strong>Perth Zoo precinct</strong><span>Quokkas, numbats and an Australian Walkabout trail.</span></div></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- East Perth -->
+        <article class="area-card fade-up" data-testid="area-card-east">
+          <div class="img" style="background-image:url('assets/img/east-perth.jpg')">
+            <span class="ribbon">Heritage &amp; river</span>
+          </div>
+          <div class="area-body">
+            <h3><i class="fa-solid fa-city"></i> East Perth</h3>
+            <p class="desc">Historic buildings, riverside walks and quiet markets just east of the CBD.</p>
+            <h4>Local picks</h4>
+            <ul class="spots-list">
+              <li><i class="fa-solid fa-sailboat"></i><div><strong>Claisebrook Cove</strong><span>Reflective water lined with sculptures and small cafes.</span></div></li>
+              <li><i class="fa-solid fa-baseball"></i><div><strong>The WACA Ground</strong><span>Test cricket's WA home : tour the museum on quiet days.</span></div></li>
+              <li><i class="fa-solid fa-seedling"></i><div><strong>Queens Gardens</strong><span>Lily ponds, fountains and a bronze Peter Pan.</span></div></li>
+              <li><i class="fa-solid fa-place-of-worship"></i><div><strong>East Perth Cemeteries</strong><span>Perth's oldest burial ground : eerie and atmospheric.</span></div></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- West Perth -->
+        <article class="area-card fade-up" data-testid="area-card-west">
+          <div class="img" style="background-image:url('assets/img/west-perth-sunset.jpg')">
+            <span class="ribbon">Kings Park &amp; sunsets</span>
+          </div>
+          <div class="area-body">
+            <h3><i class="fa-solid fa-tree"></i> West Perth</h3>
+            <p class="desc">Kings Park on your doorstep, boutique shopping in Subiaco and the city's best sunset spots.</p>
+            <h4>Local picks</h4>
+            <ul class="spots-list">
+              <li><i class="fa-solid fa-tower-observation"></i><div><strong>Kings Park DNA Tower</strong><span>15m spiral with sweeping views over the Swan River.</span></div></li>
+              <li><i class="fa-solid fa-stairs"></i><div><strong>Jacob's Ladder</strong><span>242 steep steps : Perth's favourite outdoor gym.</span></div></li>
+              <li><i class="fa-solid fa-glass-water"></i><div><strong>Matilda Bay</strong><span>Lawn-and-river sundowners with uni rowers gliding past.</span></div></li>
+              <li><i class="fa-solid fa-bag-shopping"></i><div><strong>Subiaco Markets</strong><span>Saturday-morning produce, pastries and flowers.</span></div></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Fremantle -->
+        <article class="area-card fade-up" data-testid="area-card-fremantle">
+          <div class="img" style="background-image:url('assets/img/fremantle.jpg')">
+            <span class="ribbon">Port-city soul</span>
+          </div>
+          <div class="area-body">
+            <h3><i class="fa-solid fa-anchor"></i> Fremantle</h3>
+            <p class="desc">Port-city vibes, weekend markets and convict-era streets that feel like another country.</p>
+            <h4>Local picks</h4>
+            <ul class="spots-list">
+              <li><i class="fa-solid fa-store"></i><div><strong>Fremantle Markets</strong><span>An 1897 hall heaving with food, crafts and live music.</span></div></li>
+              <li><i class="fa-solid fa-mug-saucer"></i><div><strong>Cappuccino Strip</strong><span>South Terrace's Italian-style espresso row.</span></div></li>
+              <li><i class="fa-solid fa-archway"></i><div><strong>Round House</strong><span>Perth's oldest standing building : the Time Ball still drops daily.</span></div></li>
+              <li><i class="fa-solid fa-fish"></i><div><strong>Fishing Boat Harbour</strong><span>Fish &amp; chips on the wharf, with seals if you're lucky.</span></div></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Cottesloe / Scarborough -->
+        <article class="area-card fade-up" data-testid="area-card-cottesloe">
+          <div class="img" style="background-image:url('assets/img/cottesloe-beach.jpg')">
+            <span class="ribbon">Beach culture</span>
+          </div>
+          <div class="area-body">
+            <h3><i class="fa-solid fa-water"></i> Cottesloe &amp; Scarborough</h3>
+            <p class="desc">Beach culture, sunset dining and the coastal walks Perth is famous for.</p>
+            <h4>Local picks</h4>
+            <ul class="spots-list">
+              <li><i class="fa-solid fa-umbrella-beach"></i><div><strong>Cottesloe Beach</strong><span>Norfolk pines, calm water and the iconic Indiana on the sand.</span></div></li>
+              <li><i class="fa-solid fa-mug-saucer"></i><div><strong>Indiana Tea House</strong><span>Edwardian pavilion serving cocktails at golden hour.</span></div></li>
+              <li><i class="fa-solid fa-person-swimming"></i><div><strong>Scarborough Beach</strong><span>Big-wave surf, ocean pool and a buzzing esplanade.</span></div></li>
+              <li><i class="fa-solid fa-martini-glass-citrus"></i><div><strong>The Sandbar</strong><span>Toes-in-sand seafood : the perfect Sunday lunch.</span></div></li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand"><i class="fa-solid fa-star"></i> Local Explorer Perth</div>
+          <p>An independent guide to the corners of Perth only locals usually know about.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="areas.html">Areas</a></li>
+            <li><a href="food.html">Food &amp; Coffee</a></li>
+            <li><a href="nature.html">Nature &amp; Walks</a></li>
+            <li><a href="planner.html">Plan Your Day</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Areas</h5>
+          <ul>
+            <li><a href="areas.html">North Perth</a></li>
+            <li><a href="areas.html">South Perth</a></li>
+            <li><a href="areas.html">Fremantle</a></li>
+            <li><a href="areas.html">Cottesloe</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <p><i class="fa-solid fa-envelope" style="margin-right:6px;color:var(--sunset)"></i> hello@localexplorerperth.au</p>
+          <p><i class="fa-solid fa-location-dot" style="margin-right:6px;color:var(--sunset)"></i> Perth, Western Australia</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; <span id="year"></span> Local Explorer Perth. Crafted on Whadjuk Noongar Country.</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>

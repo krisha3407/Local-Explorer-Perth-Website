@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plan Your Day - Local Explorer Perth</title>
+  <meta name="description" content="Build a one-day local itinerary across Perth's best neighbourhoods - cafe, lunch, sunset spot, dinner. Curated by locals." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-testid="planner-page">
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" data-testid="brand-link">
+        <i class="fa-solid fa-star"></i>
+        <span>Local Explorer Perth</span>
+      </a>
+      <nav>
+        <ul class="nav-menu" data-testid="desktop-nav">
+          <li><a href="index.html" data-testid="nav-home">Home</a></li>
+          <li><a href="areas.html" data-testid="nav-areas">Areas</a></li>
+          <li><a href="food.html" data-testid="nav-food">Food &amp; Coffee</a></li>
+          <li><a href="nature.html" data-testid="nav-nature">Nature</a></li>
+          <li><a href="planner.html" class="active" data-testid="nav-planner">Plan Your Day</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" data-testid="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div class="mobile-menu" data-testid="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="areas.html">Areas</a>
+      <a href="food.html">Food &amp; Coffee</a>
+      <a href="nature.html">Nature</a>
+      <a href="planner.html" class="active">Plan Your Day</a>
+    </div>
+  </header>
+
+  <section class="page-hero" style="background:linear-gradient(135deg,var(--ocean-dark) 0%,var(--sunset) 100%)">
+    <div class="container">
+      <h1 data-testid="planner-title">Plan Your Perth Day</h1>
+      <p>Tell us which neighbourhood you want to explore and which parts of the day matter most. We'll stitch together a local-style itinerary in seconds.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="planner-layout">
+
+        <!-- FORM -->
+        <div class="planner-card">
+          <h3><i class="fa-solid fa-sliders" style="color:var(--sunset);margin-right:8px"></i>Build my day</h3>
+          <form data-testid="planner-form" autocomplete="off">
+
+            <div class="form-row">
+              <label for="area">Choose your area</label>
+              <select id="area" name="area" data-testid="planner-area-select" required>
+                <option value="North Perth">North Perth</option>
+                <option value="South Perth">South Perth</option>
+                <option value="East Perth">East Perth</option>
+                <option value="West Perth">West Perth</option>
+                <option value="Fremantle">Fremantle</option>
+                <option value="Cottesloe / Scarborough">Cottesloe / Scarborough</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label>Which parts of the day?</label>
+              <div class="checkbox-grid" data-testid="planner-slots">
+                <label class="check-pill"><input type="checkbox" name="slot" value="morning"     checked data-testid="slot-morning"><span>Morning</span></label>
+                <label class="check-pill"><input type="checkbox" name="slot" value="midmorning"  checked data-testid="slot-midmorning"><span>Mid-morning</span></label>
+                <label class="check-pill"><input type="checkbox" name="slot" value="lunch"       checked data-testid="slot-lunch"><span>Lunch</span></label>
+                <label class="check-pill"><input type="checkbox" name="slot" value="afternoon"   checked data-testid="slot-afternoon"><span>Afternoon</span></label>
+                <label class="check-pill"><input type="checkbox" name="slot" value="sunset"      checked data-testid="slot-sunset"><span>Sunset</span></label>
+                <label class="check-pill"><input type="checkbox" name="slot" value="dinner"      checked data-testid="slot-dinner"><span>Dinner</span></label>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="name">Who's the day for? <span style="color:var(--muted);font-weight:400">(optional)</span></label>
+              <input type="text" id="name" name="name" placeholder="e.g. me and my mum, weekend visitors..." data-testid="planner-name-input" />
+            </div>
+
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px">
+              <button type="submit" class="btn btn-primary" data-testid="planner-submit-btn">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Build my day
+              </button>
+              <button type="button" class="btn btn-outline" data-testid="planner-reset-btn">
+                <i class="fa-solid fa-arrow-rotate-left"></i> Reset
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- OUTPUT -->
+        <div class="itinerary empty" data-testid="planner-output">
+          <i class="fa-solid fa-route"></i>
+          <p>Pick an area and time slots, then hit <strong>Build my day</strong>.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand"><i class="fa-solid fa-star"></i> Local Explorer Perth</div>
+          <p>An independent guide to the corners of Perth only locals usually know about.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="areas.html">Areas</a></li>
+            <li><a href="food.html">Food &amp; Coffee</a></li>
+            <li><a href="nature.html">Nature &amp; Walks</a></li>
+            <li><a href="planner.html">Plan Your Day</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Areas</h5>
+          <ul>
+            <li><a href="areas.html">North Perth</a></li>
+            <li><a href="areas.html">South Perth</a></li>
+            <li><a href="areas.html">Fremantle</a></li>
+            <li><a href="areas.html">Cottesloe</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <p><i class="fa-solid fa-envelope" style="margin-right:6px;color:var(--sunset)"></i> hello@localexplorerperth.au</p>
+          <p><i class="fa-solid fa-location-dot" style="margin-right:6px;color:var(--sunset)"></i> Perth, Western Australia</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; <span id="year"></span> Local Explorer Perth. Crafted on Whadjuk Noongar Country.</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>
